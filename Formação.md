@@ -11,8 +11,8 @@
 
 **_Básico_**<br>
 
-1.1 - [Curso Básico de AdvPL](https://www.youtube.com/watch?v=l5xoi3Gi02w&list=PLAWoayiqLMTw1EuqgI1Hjia9sGhHtu46j) - 02 - 00:00 <br>
-1.2 - [Curso de Lógica de Programação com ADVPL](https://www.youtube.com/playlist?list=PLs_U_6Y_fR8HXaPj2BFwHE0KDnIYMcZra) <br>
+1.1 - [Curso Básico de AdvPL](https://www.youtube.com/watch?v=l5xoi3Gi02w&list=PLAWoayiqLMTw1EuqgI1Hjia9sGhHtu46j) - OK <br>
+1.2 - [Curso de Lógica de Programação com ADVPL](https://www.youtube.com/playlist?list=PLs_U_6Y_fR8HXaPj2BFwHE0KDnIYMcZra) - ... <br>
 1.3 - [Formação Desenvolvedor ADVPL e SQL](https://www.youtube.com/watch?v=ZjHAjEZcgTg&list=PLs_U_6Y_fR8F01aetROoi-xCZQQ9PJjyz) <br>
 1.4 - [Curso Linguagens ADVPL e SQL](https://www.youtube.com/playlist?list=PLs_U_6Y_fR8F01aetROoi-xCZQQ9PJjyz) <br>
 

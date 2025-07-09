@@ -25,6 +25,7 @@ Associado [Totvs](https://github.com/Wanderson304/GSTI-TOTVS/wiki/1.0-Forma%C3%A
 2.0 - [Programando em ADVPL - Aprenda do Zero](https://www.udemy.com/course/programando-em-advpl-aprenda-do-zero/) <br>
 2.0 - [Otimizar consultas SQL no Protheus com AdvPL+MVC](https://www.udemy.com/course/otimizar-consultas-sql-no-protheus-com-advplmvc/?couponCode=LETSLEARNNOWPP) <br>
 
+Siga para [Projetos](https://github.com/Wanderson304/TOTVS-ADVPL/wiki/Projetos) <br>
 
 **_Intermediário_**<br>
 

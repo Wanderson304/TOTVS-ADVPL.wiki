@@ -23,11 +23,12 @@ Associado [Totvs](https://github.com/Wanderson304/GSTI-TOTVS/wiki/1.0-Forma%C3%A
 2.0 - [Otimizar consultas SQL no Protheus com AdvPL+MVC](https://www.udemy.com/course/otimizar-consultas-sql-no-protheus-com-advplmvc/?couponCode=LETSLEARNNOWPP) <br>
 2.0 - [Power BI + Dashboard DRE + Dados do Protheus TOTVS](https://www.udemy.com/course/dashboard-dre-com-dados-dos-protheus-totvs/?couponCode=LETSLEARNNOWPP) <br>
 2.0 - [Programando em ADVPL - Aprenda do Zero](https://www.udemy.com/course/programando-em-advpl-aprenda-do-zero/) <br>
-2.0 - [Maratona de Exemplos](https://www.youtube.com/playlist?list=PLmZqxxAAT-tFKbvfDHWCmZ2NzhaawoTlO) <br>
+2.0 - [Otimizar consultas SQL no Protheus com AdvPL+MVC](https://www.udemy.com/course/otimizar-consultas-sql-no-protheus-com-advplmvc/?couponCode=LETSLEARNNOWPP) <br>
 
 
 **_Intermediário_**<br>
 
+6 - [Maratona de Exemplos](https://www.youtube.com/playlist?list=PLmZqxxAAT-tFKbvfDHWCmZ2NzhaawoTlO) <br>
 7 - [MVC Para Leigos 1.0](https://www.udemy.com/course/mvc-para-leigos-10/) <br>
 8 - [ADVPL Para Ninja 1.0](https://www.udemy.com/course/advpl-para-ninja-10/) <br>
 9 - [MVC Sem Enrolação 1.0](https://www.udemy.com/course/mvc-sem-enrolacao-10/) <br>

@@ -16,8 +16,7 @@ Associado [Totvs](https://github.com/Wanderson304/GSTI-TOTVS/wiki/1.0-Forma%C3%A
 1.1 - [Curso Básico de AdvPL](https://www.youtube.com/watch?v=l5xoi3Gi02w&list=PLAWoayiqLMTw1EuqgI1Hjia9sGhHtu46j) - OK <br>
 1.2 - [Curso de Lógica de Programação com ADVPL](https://www.youtube.com/playlist?list=PLs_U_6Y_fR8HXaPj2BFwHE0KDnIYMcZra) - Aula 07 - ... <br>
 1.2 - [Como Sair do ZERO no AdvPL em APENAS UMA AULA](https://www.youtube.com/watch?v=dPKbFAWbjng) <br>
-1.3 - [Formação Desenvolvedor ADVPL e SQL](https://www.youtube.com/watch?v=ZjHAjEZcgTg&list=PLs_U_6Y_fR8F01aetROoi-xCZQQ9PJjyz) <br>
-1.4 - [Curso Linguagens ADVPL e SQL](https://www.youtube.com/playlist?list=PLs_U_6Y_fR8F01aetROoi-xCZQQ9PJjyz) <br>
+1.3 - [Curso Linguagens ADVPL e SQL](https://www.youtube.com/playlist?list=PLs_U_6Y_fR8F01aetROoi-xCZQQ9PJjyz) <br>
 
 2.1 - [Programando em ADVPL - Aprenda do Zero](https://www.udemy.com/course/programando-em-advpl-aprenda-do-zero/) <br>
 2.2 - [Maratona de Exemplos](https://www.youtube.com/playlist?list=PLmZqxxAAT-tFKbvfDHWCmZ2NzhaawoTlO) <br>

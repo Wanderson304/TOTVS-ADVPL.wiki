@@ -1,6 +1,8 @@
 **API's**
 
 [Doc TOTVS API](https://api.totvs.com.br/) <br>
+[Guia de implementacao das APIs TOTVS](https://tdn.totvs.com/display/INT/Guia+de+implementacao+das+APIs+TOTVS) <br>
+[Doc API reference TOTVS](https://api.totvs.com.br/) <br>
 
 [Consumindo APIs Rest pelo Protheus - Introdução](https://www.youtube.com/watch?v=lXX8qNh-a_s) <br>
 [Api Rest no Protheus Funciona Perfeito. Exemplo Simples e fácil entendimento](https://www.youtube.com/watch?v=BMpqNP5PFyw) <br>

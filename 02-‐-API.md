@@ -1,5 +1,11 @@
 **API's**
 
-[Home](https://github.com/Wanderson304/TOTVS-ADVPL/wiki/02-%E2%80%90-API) <br>
+[Doc TOTVS API](https://api.totvs.com.br/) <br>
+
+[Consumindo APIs Rest pelo Protheus - Introdução](https://www.youtube.com/watch?v=lXX8qNh-a_s) <br>
+[Api Rest no Protheus Funciona Perfeito. Exemplo Simples e fácil entendimento](https://www.youtube.com/watch?v=BMpqNP5PFyw) <br>
+[Como configurar Webservice REST no Protheus](https://www.youtube.com/watch?v=EbSAtpfoWL8&list=PLSrgXlVR8yVUSj35TRZleQOgJ6s3YXnJu) <br>
+
+
 
 

@@ -12,7 +12,7 @@
 
 **API REST**
 
-[????]
+[Configurando os serviços REST 2.0 no TOTVS Protheus 12.1.2410](https://www.youtube.com/watch?v=caEslWR-XjU) <br>
 
 **API SOAP**
 

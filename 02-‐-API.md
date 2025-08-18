@@ -5,8 +5,8 @@
 [Doc API reference TOTVS](https://api.totvs.com.br/) <br>
 [Doc - Framework | REST e SOAP](https://tdn.totvs.com/display/framework/Framework+%7C+REST+e+SOAP)
 
-[Rest Protheus | Configuração inicial](https://unit.edusense.app/#/player/1400?lesson_id=6133) <br>
-[Consumindo APIs Rest pelo Protheus - Introdução](https://www.youtube.com/watch?v=lXX8qNh-a_s) <br>
+[Rest Protheus | Configuração inicial](https://unit.edusense.app/#/player/1400?lesson_id=6133) - OK <br>
+[Consumindo APIs Rest pelo Protheus - Introdução](https://www.youtube.com/watch?v=lXX8qNh-a_s) - ... <br>
 [Api Rest no Protheus Funciona Perfeito. Exemplo Simples e fácil entendimento](https://www.youtube.com/watch?v=BMpqNP5PFyw) <br>
 
 **API REST**

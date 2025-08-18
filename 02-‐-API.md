@@ -18,6 +18,8 @@
 
 **API SOAP**
 
-[????]
+[DIFERENÇA SOAP X REST | WEBSERVICE TOTVS PROTHEUS ADVPL](https://www.youtube.com/watch?v=hhp75KynVCc) <br>
+[[PROTOCOLO SOAP | O QUE É?] TOTVS PROTHEUS | WEBSERVICE](https://www.youtube.com/watch?v=1W16wN8lIl8) <br>
+[Consumindo um WebService SOAP através da TWSDLManager - Maratona AdvPL e TL++ 516](https://www.youtube.com/watch?v=V_ag-yreXNI) <br>
 
 

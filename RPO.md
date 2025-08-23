@@ -1,8 +1,14 @@
 **RPO**
 
+[Doc Application Server - RPOs Multi Idioma](https://tdn.totvs.com/display/tec/Application+Server+-+RPOs+Multi+Idioma) <br> 
+[Doc Application Server - RPOs Segregados](https://tdn.totvs.com/display/tec/Application+Server+-+RPOs+Segregados) <br> 
+[Doc RPOs Multiplos](https://tdn.totvs.com/display/tec/RPOs+Multiplos) <br> 
 
+Associado a [AppServer](https://github.com/Wanderson304/GSTI-TOTVS/wiki/AppServer) <br>
+
+[Entendendo os 2 RPOs do Binário Harpia](https://terminaldeinformacao.com/2022/01/13/entendendo-os-2-rpos-do-binario-harpia/) <br>
+???? <br>
 ????
-
 
 **Outros**
 

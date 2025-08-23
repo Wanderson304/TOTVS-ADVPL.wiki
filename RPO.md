@@ -7,7 +7,7 @@
 Associado a [AppServer](https://github.com/Wanderson304/GSTI-TOTVS/wiki/AppServer) <br>
 
 [Entendendo os 2 RPOs do Binário Harpia](https://terminaldeinformacao.com/2022/01/13/entendendo-os-2-rpos-do-binario-harpia/) <br>
-???? <br>
+[Como gerar arquivo com a data de todos os fontes do RPO a partir da versão 12.1.2310](https://centraldeatendimento.totvs.com/hc/pt-br/articles/19267750422167-RH-Linha-Protheus-GPE-Como-gerar-arquivo-com-a-data-de-todos-os-fontes-do-RPO-a-partir-da-vers%C3%A3o-12-1-2310) <br>
 ????
 
 **Outros**

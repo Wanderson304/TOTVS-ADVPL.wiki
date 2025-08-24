@@ -36,7 +36,6 @@ Siga para [Projetos](https://github.com/Wanderson304/TOTVS-ADVPL/wiki/Projetos) 
 
 **Outros** <br>
 
-[Configurando VsCode Protheus 12.1.2410](https://www.youtube.com/watch?v=egF3XVPt2Ek) <br>
-
+????
 
 

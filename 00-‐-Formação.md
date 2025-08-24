@@ -34,7 +34,9 @@ Siga para [Projetos](https://github.com/Wanderson304/TOTVS-ADVPL/wiki/Projetos) 
 8 - [ADVPL Para Ninja 1.0](https://www.udemy.com/course/advpl-para-ninja-10/) <br>
 9 - [MVC Sem Enrolação 1.0](https://www.udemy.com/course/mvc-sem-enrolacao-10/) <br>
 
-**_Avançado_** <br>
+**Outros** <br>
+
+[Configurando VsCode Protheus 12.1.2410](https://www.youtube.com/watch?v=egF3XVPt2Ek) <br>
 
 
 

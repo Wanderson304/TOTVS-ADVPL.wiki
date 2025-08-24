@@ -4,6 +4,7 @@
 [Guia de implementacao das APIs TOTVS](https://tdn.totvs.com/display/INT/Guia+de+implementacao+das+APIs+TOTVS) <br>
 [Doc API reference TOTVS](https://api.totvs.com.br/) <br>
 [Doc - Framework | REST e SOAP](https://tdn.totvs.com/display/framework/Framework+%7C+REST+e+SOAP)
+[Doc - Configurar Webservices rest](https://tdn.totvs.com/pages/releaseview.action?pageId=185747842) - [[TOP]] <br>
 
 **API REST**
 

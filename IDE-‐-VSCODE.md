@@ -7,3 +7,5 @@
 **Outros**
 
 Copilar código: Ctrl+F9 <br>
+Debugar: F9 <br>
+Executar: F5 <br>

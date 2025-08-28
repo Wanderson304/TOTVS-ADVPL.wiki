@@ -29,8 +29,6 @@ Siga para [Projetos](https://github.com/Wanderson304/TOTVS-ADVPL/wiki/Projetos) 
 
 **_Intermediário_**<br>
 
-6 - [Maratona de Exemplos](https://www.youtube.com/playlist?list=PLmZqxxAAT-tFKbvfDHWCmZ2NzhaawoTlO) <br>
-7 - [MVC Para Leigos 1.0](https://www.udemy.com/course/mvc-para-leigos-10/) <br>
 8 - [ADVPL Para Ninja 1.0](https://www.udemy.com/course/advpl-para-ninja-10/) <br>
 9 - [MVC Sem Enrolação 1.0](https://www.udemy.com/course/mvc-sem-enrolacao-10/) <br>
 

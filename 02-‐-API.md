@@ -15,6 +15,7 @@
 [Protheus REST API com SSL/TSL, como configurar](https://www.youtube.com/watch?v=l9EzFd7UfUo) <br>
 [Como configurar Webservice REST no Protheus](https://www.youtube.com/watch?v=EbSAtpfoWL8&list=PLSrgXlVR8yVUSj35TRZleQOgJ6s3YXnJu) <br>
 [Configurando os serviços REST 2.0 no TOTVS Protheus 12.1.2410](https://www.youtube.com/watch?v=caEslWR-XjU) <br>
+[Curso – WebServices em AdvPL (REST e SOAP)](https://terminaldeinformacao.com/2022/11/29/curso-webservices-em-advpl-rest-e-soap/) <br>
 
 **API SOAP**
 

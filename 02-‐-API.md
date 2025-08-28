@@ -16,6 +16,7 @@
 [Como configurar Webservice REST no Protheus](https://www.youtube.com/watch?v=EbSAtpfoWL8&list=PLSrgXlVR8yVUSj35TRZleQOgJ6s3YXnJu) <br>
 [Configurando os serviços REST 2.0 no TOTVS Protheus 12.1.2410](https://www.youtube.com/watch?v=caEslWR-XjU) <br>
 [Curso – WebServices em AdvPL (REST e SOAP)](https://terminaldeinformacao.com/2022/11/29/curso-webservices-em-advpl-rest-e-soap/) <br>
+[API Rest com ADVPL - Aula 01: Ambiente + VsCode + Thunder Client](https://www.youtube.com/watch?v=PRObT4TL2KQ&list=PLHNIpGW5QDwKTQ7BItRM44k8jgGUMyOx6) <br>
 
 **API SOAP**
 

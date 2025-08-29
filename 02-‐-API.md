@@ -12,6 +12,7 @@
 [Rest Protheus | Configuração inicial](https://unit.edusense.app/#/player/1400?lesson_id=6133) - [[BASE]] <br>
 [Api Rest no Protheus Funciona Perfeito. Exemplo Simples e fácil entendimento](https://www.youtube.com/watch?v=BMpqNP5PFyw) - [[BASE]] <br>
 [Knowledge Week - Rest em ADVPL](https://unit.edusense.app/#/platform/home) - [[TOP]] <br>
+[Consumindo uma API básica via PROTHEUS](https://www.youtube.com/watch?v=AjQ-YbR9vvs) <br>
 
 [REST no Protheus — Básico do básico](https://medium.com/totvsdevelopers/rest-no-protheus-b%C3%A1sico-do-b%C3%A1sico-a4b4431a4e3e) <br>
 [Protheus REST API com SSL/TSL, como configurar](https://www.youtube.com/watch?v=l9EzFd7UfUo) <br>

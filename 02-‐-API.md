@@ -9,7 +9,7 @@
 **API REST**
 
 
-[Rest Protheus | Configuração inicial](https://unit.edusense.app/#/player/1400?lesson_id=6133) - [[BASE]] <br>
+[Rest Protheus | Configuração inicial](https://unit.edusense.app/#/player/1400?lesson_id=6133) - [[BASE]] - OK <br>
 [Api Rest no Protheus Funciona Perfeito. Exemplo Simples e fácil entendimento](https://www.youtube.com/watch?v=BMpqNP5PFyw) - [[BASE]] <br>
 [Knowledge Week - Rest em ADVPL](https://unit.edusense.app/#/platform/home) - [[TOP]] <br>
 [Como configurar Webservice REST no Protheus](https://www.youtube.com/watch?v=EbSAtpfoWL8&list=PLSrgXlVR8yVUSj35TRZleQOgJ6s3YXnJu) <br>

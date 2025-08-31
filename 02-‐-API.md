@@ -27,7 +27,9 @@
 [[PROTOCOLO SOAP | O QUE É?] TOTVS PROTHEUS | WEBSERVICE](https://www.youtube.com/watch?v=1W16wN8lIl8) <br>
 [Consumindo um WebService SOAP através da TWSDLManager - Maratona AdvPL e TL++ 516](https://www.youtube.com/watch?v=V_ag-yreXNI) <br>
 
-**Outros**
+**Segurança**
+
+[Porta Multiprotocolo - Geração de Certificado](https://tdn.totvs.com/pages/viewpage.action?pageId=548376390) <br>
 
 [Protheus REST API com SSL/TSL, como configurar](https://www.youtube.com/watch?v=l9EzFd7UfUo) <br>
 [Como configurar Webservice REST no Protheus com SSL?](https://www.youtube.com/watch?v=FdIEvPi0-M0&list=PLSrgXlVR8yVUSj35TRZleQOgJ6s3YXnJu&index=2) <br>

@@ -34,3 +34,7 @@
 [Protheus REST API com SSL/TSL, como configurar](https://www.youtube.com/watch?v=l9EzFd7UfUo) <br>
 [Como configurar Webservice REST no Protheus com SSL?](https://www.youtube.com/watch?v=FdIEvPi0-M0&list=PLSrgXlVR8yVUSj35TRZleQOgJ6s3YXnJu&index=2) <br>
 [WebService Rest (HTTPS) - Corrigindo o erro de Certificado Digital](https://www.youtube.com/watch?v=1GPkM5FU43E) - Gerar certificado <br>
+
+**Outros**
+
+[Fonte de exemplo de API](https://github.com/CanalInclude/API-Rest-com-Advpl) - [[TOP]] <br>

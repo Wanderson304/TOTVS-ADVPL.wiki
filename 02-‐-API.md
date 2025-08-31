@@ -12,7 +12,7 @@
 [Rest Protheus | Configuração inicial](https://unit.edusense.app/#/player/1400?lesson_id=6133) - [[BASE]] - OK <br>
 [Api Rest no Protheus Funciona Perfeito. Exemplo Simples e fácil entendimento](https://www.youtube.com/watch?v=BMpqNP5PFyw) - [[BASE]] - OK <br>
 [Configurando os serviços REST 2.0 no TOTVS Protheus 12.1.2410](https://www.youtube.com/watch?v=caEslWR-XjU) - OK <br>
-[Como configurar Webservice REST no Protheus](https://www.youtube.com/watch?v=EbSAtpfoWL8&list=PLSrgXlVR8yVUSj35TRZleQOgJ6s3YXnJu) - [[BASE]] - Aula 4 <br>
+[Como configurar Webservice REST no Protheus](https://www.youtube.com/watch?v=EbSAtpfoWL8&list=PLSrgXlVR8yVUSj35TRZleQOgJ6s3YXnJu) - [[BASE]] - Aula 4 - ... <br>
 [Consumindo uma API básica via PROTHEUS](https://www.youtube.com/watch?v=AjQ-YbR9vvs) <br>
 [Knowledge Week - Rest em ADVPL](https://unit.edusense.app/#/platform/home) - [[TOP]] <br>
 [Design de APIs | O que é API? | O que é REST?](https://unit.edusense.app/#/player/666?lesson_id=3366) <br>

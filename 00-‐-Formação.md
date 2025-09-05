@@ -14,7 +14,7 @@ Associado [Totvs](https://github.com/Wanderson304/GSTI-TOTVS/wiki/1.0-Forma%C3%A
 **_Básico_**<br>
 
 1.1 - [Curso Básico de AdvPL](https://www.youtube.com/watch?v=l5xoi3Gi02w&list=PLAWoayiqLMTw1EuqgI1Hjia9sGhHtu46j) - OK <br>
-1.2 - [Curso de Lógica de Programação com ADVPL](https://www.youtube.com/playlist?list=PLs_U_6Y_fR8HXaPj2BFwHE0KDnIYMcZra) - Aula 13 - 05:30 <br>
+1.2 - [Curso de Lógica de Programação com ADVPL](https://www.youtube.com/playlist?list=PLs_U_6Y_fR8HXaPj2BFwHE0KDnIYMcZra) - Aula 13 - 15:00 <br>
 1.2 - [Como Sair do ZERO no AdvPL em APENAS UMA AULA](https://www.youtube.com/watch?v=dPKbFAWbjng) <br>
 1.3 - [Curso Linguagens ADVPL e SQL](https://www.youtube.com/playlist?list=PLs_U_6Y_fR8F01aetROoi-xCZQQ9PJjyz) <br>
 1.3 - [TOTVS Protheus - ADVPL do Básico ao Avançado](https://www.udemy.com/course/totvs-protheus-advpl/?srsltid=AfmBOop7nSVejl2AJjHV0osLC59HP-3Lx2Aeqjw8SkhCt-YqUJZGnTXI) <br>

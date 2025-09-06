@@ -10,6 +10,7 @@
 **API REST**
 
 [Rest Protheus | Configuração inicial](https://unit.edusense.app/#/player/1400?lesson_id=6133) - [[BASE]] - OK <br>
+[Configurando os serviços SOAP e REST](https://academy.fluig.com/mod/pagevideotranscricao/view.php?id=1350&forceview=1) - [[BASE]] <br>
 [Api Rest no Protheus Funciona Perfeito. Exemplo Simples e fácil entendimento](https://www.youtube.com/watch?v=BMpqNP5PFyw) - [[BASE]] - OK <br>
 [Configurando os serviços REST 2.0 no TOTVS Protheus 12.1.2410](https://www.youtube.com/watch?v=caEslWR-XjU) - OK <br>
 [Como configurar Webservice REST no Protheus](https://www.youtube.com/watch?v=EbSAtpfoWL8&list=PLSrgXlVR8yVUSj35TRZleQOgJ6s3YXnJu) - [[BASE]] - Aula 7 - ... <br>

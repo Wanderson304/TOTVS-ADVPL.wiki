@@ -22,6 +22,8 @@
 [Curso – WebServices em AdvPL (REST e SOAP)](https://terminaldeinformacao.com/2022/11/29/curso-webservices-em-advpl-rest-e-soap/) <br>
 [API Rest com ADVPL - Aula 01: Ambiente + VsCode + Thunder Client](https://www.youtube.com/watch?v=PRObT4TL2KQ&list=PLHNIpGW5QDwKTQ7BItRM44k8jgGUMyOx6) <br>
 
+===================================================================================
+
 **API SOAP**
 
 [Doc geral SOAP]() <br>

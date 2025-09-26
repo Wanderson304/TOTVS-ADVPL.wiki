@@ -14,6 +14,9 @@
 [Api Rest no Protheus Funciona Perfeito. Exemplo Simples e fácil entendimento](https://www.youtube.com/watch?v=BMpqNP5PFyw) - [[BASE]] - OK <br>
 [Configurando os serviços REST 2.0 no TOTVS Protheus 12.1.2410](https://www.youtube.com/watch?v=caEslWR-XjU) - OK <br>
 [Como configurar Webservice REST no Protheus](https://www.youtube.com/watch?v=EbSAtpfoWL8&list=PLSrgXlVR8yVUSj35TRZleQOgJ6s3YXnJu) - [[BASE]] - Aula 7 - ... <br>
+[Webservice REST no ERP Protheus – parte 1](https://sempreju.com.br/webservice-rest-no-erp-protheus-part-1/) <br>
+[Meu primeiro serviço REST no Protheus – parte 2](https://sempreju.com.br/meu-primeiro-servico-rest-no-protheus-parte-2/) <br>
+
 [ADVPL Webservices REST](https://www.youtube.com/playlist?list=PLiUbny_v9yPKQfjulm-RG_I1M3cedckrq) <br>
 [Consumindo uma API básica via PROTHEUS](https://www.youtube.com/watch?v=AjQ-YbR9vvs) <br>
 [Knowledge Week - Rest em ADVPL](https://unit.edusense.app/#/platform/home) - [[TOP]] <br>

@@ -14,6 +14,7 @@ Associado [Totvs](https://github.com/Wanderson304/GSTI-TOTVS/wiki/1.0-Forma%C3%A
 
 **_Básico_**<br>
 
+0.0 - [ADVPL - Configuração básica REST do protheus](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360045401793-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-ADVPL-Configura%C3%A7%C3%A3o-b%C3%A1sica-REST-do-protheus) - [[TOP]] <br>
 1.1 - [Curso Básico de AdvPL](https://www.youtube.com/watch?v=l5xoi3Gi02w&list=PLAWoayiqLMTw1EuqgI1Hjia9sGhHtu46j) - OK <br>
 1.2 - [Curso de Lógica de Programação com ADVPL](https://www.youtube.com/playlist?list=PLs_U_6Y_fR8HXaPj2BFwHE0KDnIYMcZra) - OK <br>
 1.2 - [Como Sair do ZERO no AdvPL em APENAS UMA AULA](https://www.youtube.com/watch?v=dPKbFAWbjng) - 01:06:00 <br>

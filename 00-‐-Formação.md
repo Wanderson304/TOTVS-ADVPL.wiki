@@ -36,6 +36,6 @@ Siga para [Projetos](https://github.com/Wanderson304/TOTVS-ADVPL/wiki/Projetos) 
 
 **Outros** <br>
 
-????
+[Formação Desenvolvedor ADVPL – Do Zero ao Expert em Protheus](https://doity.com.br/formacao-desenvolvedor-advpl-do-zero-ao-expert-em-protheus)
 
 

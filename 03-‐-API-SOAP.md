@@ -20,3 +20,5 @@ Associado a [ADVPN/SOAP](https://github.com/Wanderson304/GSTI-TOTVS/wiki/SOAP) <
 ================================================================================
 
 **Segurança**
+
+[Como habilitar e configurar a Security no WebService SOAP do AppServer](https://terminaldeinformacao.com/2023/11/03/como-habilitar-e-configurar-a-security-no-webservice-soap-do-appserver/) <br>

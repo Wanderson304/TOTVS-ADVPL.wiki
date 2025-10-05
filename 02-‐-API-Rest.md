@@ -28,7 +28,6 @@
 
 ================================================================================
 
-
 **Segurança**
 
 [Porta Multiprotocolo - Geração de Certificado](https://tdn.totvs.com/pages/viewpage.action?pageId=548376390) <br>

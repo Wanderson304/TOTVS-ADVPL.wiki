@@ -28,19 +28,6 @@
 
 ================================================================================
 
-**API SOAP**
-
-Associado a [ADVPN/SOAP](https://github.com/Wanderson304/GSTI-TOTVS/wiki/SOAP) <br>
-
-[Doc geral SOAP]() <br>
-[Doc Configuração de Portais e WebServices](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360026453811-Framework-Linha-Protheus-Configura%C3%A7%C3%A3o-de-Portais-e-WebServices) <br>
-[Doc Configurar Portais e Webservices](https://tdn-homolog.totvs.com/display/framework/Configurar+Portais+e+Webservices) <br>
-[Doc Linha Protheus - Configuração de Portais e WebServices](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360026453811-Framework-Linha-Protheus-Configura%C3%A7%C3%A3o-de-Portais-e-WebServices) <br>
-
-[DIFERENÇA SOAP X REST | WEBSERVICE TOTVS PROTHEUS ADVPL](https://www.youtube.com/watch?v=hhp75KynVCc) <br>
-[[PROTOCOLO SOAP | O QUE É?] TOTVS PROTHEUS | WEBSERVICE](https://www.youtube.com/watch?v=1W16wN8lIl8) <br>
-[Configurando os serviços SOAP e REST](https://academy.fluig.com/mod/pagevideotranscricao/view.php?id=1350&forceview=1) - [[BASE]] <br>
-[Consumindo um WebService SOAP através da TWSDLManager - Maratona AdvPL e TL++ 516](https://www.youtube.com/watch?v=V_ag-yreXNI) <br>
 
 **Segurança**
 

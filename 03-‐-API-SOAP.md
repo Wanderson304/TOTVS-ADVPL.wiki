@@ -7,6 +7,11 @@ Associado a [ADVPN/SOAP](https://github.com/Wanderson304/GSTI-TOTVS/wiki/SOAP) <
 [Doc Configurar Portais e Webservices](https://tdn-homolog.totvs.com/display/framework/Configurar+Portais+e+Webservices) <br>
 [Doc Linha Protheus - Configuração de Portais e WebServices](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360026453811-Framework-Linha-Protheus-Configura%C3%A7%C3%A3o-de-Portais-e-WebServices) <br>
 
+[Como Configurar um WebService em AdvPL utilizando SOAP](https://terminaldeinformacao.com/2019/02/05/como-configurar-um-webservice-em-advpl-utilizando-soap/) <br>
+[]() <br>
+[]() <br>
+[]() <br>
+
 [DIFERENÇA SOAP X REST | WEBSERVICE TOTVS PROTHEUS ADVPL](https://www.youtube.com/watch?v=hhp75KynVCc) <br>
 [[PROTOCOLO SOAP | O QUE É?] TOTVS PROTHEUS | WEBSERVICE](https://www.youtube.com/watch?v=1W16wN8lIl8) <br>
 [Configurando os serviços SOAP e REST](https://academy.fluig.com/mod/pagevideotranscricao/view.php?id=1350&forceview=1) - [[BASE]] <br>

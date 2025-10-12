@@ -20,6 +20,11 @@ Associado [Totvs](https://github.com/Wanderson304/GSTI-TOTVS/wiki/1.0-Forma%C3%A
 1.2 - [Como Sair do ZERO no AdvPL em APENAS UMA AULA](https://www.youtube.com/watch?v=dPKbFAWbjng) - 01:13:00 <br>
 1.3 - [Curso Linguagens ADVPL e SQL](https://www.youtube.com/playlist?list=PLs_U_6Y_fR8F01aetROoi-xCZQQ9PJjyz) <br>
 1.3 - [TOTVS Protheus - ADVPL do Básico ao Avançado](https://www.udemy.com/course/totvs-protheus-advpl/?srsltid=AfmBOop7nSVejl2AJjHV0osLC59HP-3Lx2Aeqjw8SkhCt-YqUJZGnTXI) <br>
+
+Siga para [Projetos](https://github.com/Wanderson304/TOTVS-ADVPL/wiki/Projetos) <br>
+
+**_Intermediário_**<br>
+
 1.4 - [Curso Relatórios para o Protheus](https://www.youtube.com/playlist?list=PLs_U_6Y_fR8GaQhTFjthJ_LhUXcyf8XfH) <br>
 1.5 - [Projeto ADVPL e SQL](https://www.youtube.com/playlist?list=PLs_U_6Y_fR8FgeCtFY3l5aU5-0C-u3-z4) <br>
 
@@ -27,12 +32,6 @@ Associado [Totvs](https://github.com/Wanderson304/GSTI-TOTVS/wiki/1.0-Forma%C3%A
 2.0 - [Power BI + Dashboard DRE + Dados do Protheus TOTVS](https://www.udemy.com/course/dashboard-dre-com-dados-dos-protheus-totvs/?couponCode=LETSLEARNNOWPP) <br>
 2.0 - [Otimizar consultas SQL no Protheus com AdvPL+MVC](https://www.udemy.com/course/otimizar-consultas-sql-no-protheus-com-advplmvc/?couponCode=LETSLEARNNOWPP) <br>
 
-Siga para [Projetos](https://github.com/Wanderson304/TOTVS-ADVPL/wiki/Projetos) <br>
-
-**_Intermediário_**<br>
-
-8 - [ADVPL Para Ninja 1.0](https://www.udemy.com/course/advpl-para-ninja-10/) <br>
-9 - [MVC Sem Enrolação 1.0](https://www.udemy.com/course/mvc-sem-enrolacao-10/) <br>
 
 **Outros** <br>
 

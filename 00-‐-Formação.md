@@ -36,6 +36,7 @@ Siga para [Projetos](https://github.com/Wanderson304/TOTVS-ADVPL/wiki/Projetos) 
 
 **Outros** <br>
 
+[Como criar uma rotina em ADVPL para execução de testes no Protheus](https://www.youtube.com/watch?v=W3EEKrAAoEM&list=PLs_U_6Y_fR8HXaPj2BFwHE0KDnIYMcZra&index=5) <br>
 [Formação Desenvolvedor ADVPL – Do Zero ao Expert em Protheus](https://doity.com.br/formacao-desenvolvedor-advpl-do-zero-ao-expert-em-protheus)
 
 

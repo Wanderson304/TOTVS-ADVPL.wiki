@@ -4,4 +4,6 @@
 Solução: Reconect o server ao ambiente ou verifique se o appserver está rodando<br>
 
 [[ERRO:]] Não encontrou o arquivo PRTOPDEF.ch <br>
-Solução: Baixe o arquivo no Portal de Downloads da Totvs ou baixe o pacote completo de Includes<br>
+Solução:  <br>
+- Solução 01 - Se o arquivo já existe na pasta Include, realize a compilação do fonte que apresenta o problema <br>
+- Solução 02 - se o arquivo não existe na pasta include, Baixe o arquivo no Portal de Downloads da Totvs ou baixe o pacote completo de Includes<br>

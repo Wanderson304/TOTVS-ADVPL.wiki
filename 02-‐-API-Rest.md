@@ -19,7 +19,8 @@
 [Meu primeiro serviço REST no Protheus – parte 2](https://sempreju.com.br/meu-primeiro-servico-rest-no-protheus-parte-2/) <br>
 
 [ADVPL Webservices REST](https://www.youtube.com/playlist?list=PLiUbny_v9yPKQfjulm-RG_I1M3cedckrq) <br>
-[Consumindo APIs Rest pelo Protheus - Introdução](https://www.youtube.com/watch?v=lXX8qNh-a_s) - [[BASE]] <br>
+[Consumindo APIs Rest pelo Protheus - Parte 1](https://www.youtube.com/watch?v=lXX8qNh-a_s) - [[BASE]] <br>
+[Consumindo APIs Rest pelo Protheus - Parte 2](https://www.youtube.com/watch?v=RJZrwHMduXk&t=492s) - [[BASE]] <br>
 [Consumindo uma API básica via PROTHEUS](https://www.youtube.com/watch?v=AjQ-YbR9vvs) <br>
 [Knowledge Week - Rest em ADVPL](https://unit.edusense.app/#/platform/home) - [[TOP]] <br>
 [Design de APIs | O que é API? | O que é REST?](https://unit.edusense.app/#/player/666?lesson_id=3366) <br>

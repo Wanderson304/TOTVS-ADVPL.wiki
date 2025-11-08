@@ -17,7 +17,7 @@
 [Como configurar Webservice REST no Protheus](https://www.youtube.com/watch?v=EbSAtpfoWL8&list=PLSrgXlVR8yVUSj35TRZleQOgJ6s3YXnJu) - [[BASE]] - Aula 7 - ... <br>
 [Webservice REST no ERP Protheus – parte 1](https://sempreju.com.br/webservice-rest-no-erp-protheus-part-1/) <br>
 [Meu primeiro serviço REST no Protheus – parte 2](https://sempreju.com.br/meu-primeiro-servico-rest-no-protheus-parte-2/) <br>
-[Consumindo API Rest](https://www.youtube.com/watch?v=em8iGKbQ7NM&list=PLwlpC_BCqxAzkgfk0IHDw6KuypJF09H45) - [[BASE]] <br>
+[Mini Curso - Consumindo API Rest](https://www.youtube.com/watch?v=em8iGKbQ7NM&list=PLwlpC_BCqxAzkgfk0IHDw6KuypJF09H45) - [[BASE]] <br>
 
 [ADVPL Webservices REST](https://www.youtube.com/playlist?list=PLiUbny_v9yPKQfjulm-RG_I1M3cedckrq) <br>
 [Consumindo APIs Rest pelo Protheus - Parte 1](https://www.youtube.com/watch?v=lXX8qNh-a_s) - [[BASE]] <br>

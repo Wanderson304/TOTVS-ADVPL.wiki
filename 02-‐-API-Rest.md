@@ -3,7 +3,7 @@
 [Doc TOTVS API](https://api.totvs.com.br/) <br>
 [Guia de implementacao das APIs TOTVS](https://tdn.totvs.com/display/INT/Guia+de+implementacao+das+APIs+TOTVS) <br>
 [Doc API reference TOTVS](https://api.totvs.com.br/) <br>
-[Doc - Framework | REST e SOAP](https://tdn.totvs.com/display/framework/Framework+%7C+REST+e+SOAP)
+[Doc - Framework | REST e SOAP](https://tdn.totvs.com/display/framework/Framework+%7C+REST+e+SOAP) <br>
 [Doc - Configurar Webservices rest](https://tdn.totvs.com/pages/releaseview.action?pageId=185747842) - [[TOP]] <br>
 [Doc Configuração básica REST do Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360045401793-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-ADVPL-Configura%C3%A7%C3%A3o-b%C3%A1sica-REST-do-protheus) - [[BASE]] <br>
 [Doc Configurações completa REST do Protheus](https://tdn.totvs.com/pages/releaseview.action?pageId=75268866) - [[BASE]] <br>

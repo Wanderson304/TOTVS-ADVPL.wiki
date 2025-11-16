@@ -21,6 +21,7 @@ Associado [Totvs](https://github.com/Wanderson304/GSTI-TOTVS/wiki/1.0-Forma%C3%A
 1.3 - [Curso Linguagens ADVPL e SQL](https://www.youtube.com/watch?v=LzRgINLng4E&list=PLs_U_6Y_fR8F01aetROoi-xCZQQ9PJjyz) - Aula 02 - ... <br>
 1.3 - [ADVPL Orientado a Objetos](https://www.youtube.com/watch?v=0dqTYY_usWk&list=PLH-kxDidTnSEqWUeeJFgEFNQy0Dn3npsm) <br>
 1.4 - [TOTVS Protheus - ADVPL do Básico ao Avançado](https://www.udemy.com/course/totvs-protheus-advpl/?srsltid=AfmBOop7nSVejl2AJjHV0osLC59HP-3Lx2Aeqjw8SkhCt-YqUJZGnTXI) <br>
+1.5 - [Conhecendo e solucionando erros em AdvPL](https://terminaldeinformacao.com/2020/05/09/curso-conhecendo-e-solucionando-erros-em-advpl/) <br>
 
 Siga para [Projetos](https://github.com/Wanderson304/TOTVS-ADVPL/wiki/Projetos) <br>
 

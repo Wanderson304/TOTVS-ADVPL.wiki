@@ -6,6 +6,6 @@
 
 **Outros**
 
-Copilar código: Ctrl+F9 <br>
-Debugar: F9 <br>
+Compilar fonte: Ctrl+F9 <br>
+Compilar todos s fontes alterados Ctrl+F10 <br>
 Executar: F5 <br>

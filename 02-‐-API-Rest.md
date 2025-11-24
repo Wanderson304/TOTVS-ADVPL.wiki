@@ -43,6 +43,7 @@
 [WebService Rest (HTTPS) - Corrigindo o erro de Certificado Digital](https://www.youtube.com/watch?v=1GPkM5FU43E) - Gerar certificado <br>
 [Autenticacao em APIs REST - Protheus](https://www.youtube.com/watch?v=HuItX4v5Fts&list=PLSrgXlVR8yVUSj35TRZleQOgJ6s3YXnJu&index=12) <br>
 [Protheus REST API com SSL/TSL, como configurar](https://www.youtube.com/watch?v=l9EzFd7UfUo) <br>
+[Consumindo APIs externas em REST com e sem TOKEN](Consumindo APIs externas em REST com e sem TOKEN ) - [[[BASE]] <br>
 
 **Outros**
 

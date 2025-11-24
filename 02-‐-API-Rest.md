@@ -11,6 +11,7 @@
 
 **API REST**
 
+[REST no Protheus — Básico do básico](https://medium.com/totvsdevelopers/rest-no-protheus-b%C3%A1sico-do-b%C3%A1sico-a4b4431a4e3e) <br>
 [Exemplo de API](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360045401793-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-ADVPL-Configura%C3%A7%C3%A3o-b%C3%A1sica-REST-do-protheus) <br>
 [Rest Protheus | Configuração inicial](https://unit.edusense.app/#/player/1400?lesson_id=6133) - [[BASE]] - OK <br>
 [Api Rest no Protheus Funciona Perfeito. Exemplo Simples e fácil entendimento](https://www.youtube.com/watch?v=BMpqNP5PFyw) - [[BASE]] - OK <br>

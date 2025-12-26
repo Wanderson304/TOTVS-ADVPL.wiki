@@ -4,6 +4,7 @@ Associado a [Módulos/SigaLoja](https://github.com/Wanderson304/GSTI-TOTVS/wiki/
 
 **WS RPC**
 
+[Loja Linha Protheus - TOTVS PDV - Configuração de Host para release 12.1.33](https://www.youtube.com/watch?v=6M9Vbw-onOk) <br>
 [MP - Desvendando Carga de Ambiente](https://centraldeatendimento.totvs.com/hc/pt-br/articles/115012092348-MP-Desvendando-Carga-de-Ambiente?source=search) <br>
 [MP - TOTVS PDV - Configuração de comunicação TOTVS PDV](https://centraldeatendimento.totvs.com/hc/pt-br/articles/235386107-MP-TOTVS-PDV-Configura%C3%A7%C3%A3o-de-comunica%C3%A7%C3%A3o-TOTVS-PDV?source=search) <br>
 [MP - TOTVS PDV - Parâmetros de Carga de Ambiente](https://centraldeatendimento.totvs.com/hc/pt-br/articles/115012093288-MP-TOTVS-PDV-Par%C3%A2metros-de-Carga-de-Ambiente?source=search) <br>

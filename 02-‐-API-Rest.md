@@ -29,7 +29,7 @@
 [Consumindo uma API básica via PROTHEUS](https://www.youtube.com/watch?v=AjQ-YbR9vvs) <br>
 [Knowledge Week - Rest em ADVPL](https://unit.edusense.app/#/platform/home) - [[TOP]] <br>
 [Design de APIs | O que é API? | O que é REST?](https://unit.edusense.app/#/player/666?lesson_id=3366) <br>
-[Consumindo APIs externas em REST com e sem TOKEN no Protheus via AdvPL / TLPP](https://www.youtube.com/watch?v=tTmkYNuq8xI) <br>
+[Consumindo de APIs - Terminal da informação](https://www.youtube.com/watch?v=NSLGKcZ4u8Y&list=PLmZqxxAAT-tGuoBEwDi0cMXFHoxYNxfs_) <br>
 
 [REST no Protheus — Básico do básico](https://medium.com/totvsdevelopers/rest-no-protheus-b%C3%A1sico-do-b%C3%A1sico-a4b4431a4e3e) <br>
 [Curso – WebServices em AdvPL (REST e SOAP)](https://terminaldeinformacao.com/2022/11/29/curso-webservices-em-advpl-rest-e-soap/) <br>

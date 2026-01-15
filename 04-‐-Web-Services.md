@@ -1,6 +1,8 @@
 **Web Services**
 
 Associado a [Módulos/SigaLoja](https://github.com/Wanderson304/GSTI-TOTVS/wiki/2.0-Forma%C3%A7%C3%A3o-m%C3%B3dulos) <br>
+Associado a [API Rest](https://github.com/Wanderson304/TOTVS-ADVPL/wiki/02-%E2%80%90-API-Rest) <br>
+Associado a [API SOAP](https://github.com/Wanderson304/TOTVS-ADVPL/wiki/03-%E2%80%90-API-SOAP) <br>
 
 **WS RPC**
 

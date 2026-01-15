@@ -1,6 +1,7 @@
 **API SOAP**
 
 Associado a [ADVPN/SOAP](https://github.com/Wanderson304/GSTI-TOTVS/wiki/SOAP) <br>
+Associado a [Web Services](https://github.com/Wanderson304/TOTVS-ADVPL/wiki/04-%E2%80%90-Web-Services) <br>
 
 [Doc geral SOAP]() <br>
 [Doc Configuração de Portais e WebServices](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360026453811-Framework-Linha-Protheus-Configura%C3%A7%C3%A3o-de-Portais-e-WebServices) <br>

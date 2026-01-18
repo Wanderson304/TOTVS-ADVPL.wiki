@@ -20,6 +20,6 @@ Associado a [API SOAP](https://github.com/Wanderson304/TOTVS-ADVPL/wiki/03-%E2%8
 
 **Outros**
 
-[Rotina - API Carol - Clientes](https://www.youtube.com/watch?v=KOMziTvn75Y&list=PLzAO2llKDY0MITyKoV7GqKI7bbsmuyo3d&index=37) <br>
+[Rotina - API Carol - Clientes](https://www.youtube.com/watch?v=KOMziTvn75Y&list=PLzAO2llKDY0MITyKoV7GqKI7bbsmuyo3d&index=37) - Cadastro automáticos de clientes <br>
 
 

@@ -18,4 +18,8 @@ Associado a [API SOAP](https://github.com/Wanderson304/TOTVS-ADVPL/wiki/03-%E2%8
 [MP - SIGALOJA - Configuração de Carga - Ambiente Cloud](https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500000054722-MP-SIGALOJA-Configura%C3%A7%C3%A3o-de-Carga-Ambiente-Cloud?source=search) <br>
 [MP - SIGALOJA - Comunicação TOTVS PDV - Ambiente Cloud](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360060399273-MP-SIGALOJA-Comunica%C3%A7%C3%A3o-TOTVS-PDV-Ambiente-Cloud?source=search) <br>
 
+**Outros**
+
+[Rotina - API Carol - Clientes](https://www.youtube.com/watch?v=KOMziTvn75Y&list=PLzAO2llKDY0MITyKoV7GqKI7bbsmuyo3d&index=37) <br>
+
 

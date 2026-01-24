@@ -28,7 +28,7 @@ Siga para [Projetos](https://github.com/Wanderson304/TOTVS-ADVPL/wiki/Projetos) 
 
 **_Intermediário_**<br>
 
-
+[Relatórios](https://github.com/Wanderson304/TOTVS-ADVPL/wiki/Relat%C3%B3rio) <br>
 
 **Outros** <br>
 

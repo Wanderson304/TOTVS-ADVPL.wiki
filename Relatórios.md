@@ -12,5 +12,5 @@ Associado a [SmartView](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Smartvie
 
 **Outros**
 
-???? <br>
+[Como Configurar Envio de Relatório por E-mail no TOTVS Protheus](https://www.youtube.com/watch?v=9aJZK6JC2fU&list=PLEmgtFlL9D1MMbepI6fBP7oOYllvogJVt&index=41) <br>
 

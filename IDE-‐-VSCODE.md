@@ -9,3 +9,4 @@
 Compilar fonte: Ctrl+F9 <br>
 Compilar todos s fontes alterados Ctrl+F10 <br>
 Executar: F5 <br>
+abrir paleta de comandos: Pressione Ctrl + Shift, depois aperte P

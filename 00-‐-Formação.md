@@ -9,6 +9,7 @@ Associado [Totvs](https://github.com/Wanderson304/GSTI-TOTVS/wiki/1.0-Forma%C3%A
 [Aprenda a instalar o TOTVS Developer Studio(TDS)](https://www.youtube.com/watch?v=_0r68CnWdVc&list=PL_rmI41tIxYGPbgpv-SLqFU6l6LBxoDY3&index=4) <br>
 [ADVPL no VSCODE: "Xau" TDS!!!](https://www.youtube.com/watch?v=agumFzhJYqE) <br>
 [ADVPL - Configuração básica REST do protheus](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360045401793-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-ADVPL-Configura%C3%A7%C3%A3o-b%C3%A1sica-REST-do-protheus) - [[TOP]] <br>
+[Como criar um novo ambiente Protheus para usar o debug no VSCode](https://www.youtube.com/watch?v=_KD7goQBVc4&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=23) <br>
 
 **Formação** <br>
 
